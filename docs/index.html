@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CurseForge Studio · Independent Minecraft author workspace</title>
-<meta name="description" content="A private macOS workspace for preparing and reviewing Minecraft Bedrock and Java releases. Explore a sample release review.">
+<meta name="description" content="A private web and Mac workspace for preparing and reviewing Minecraft Bedrock and Java releases. Explore a sample release review.">
 <meta name="referrer" content="no-referrer">
 <style>
 *{box-sizing:border-box}html{background:#101516;color:#f6f5ee;font:16px/1.55 system-ui,sans-serif;scroll-behavior:smooth}body{margin:auto;max-width:1250px;padding:0 5%}a{color:inherit;text-underline-offset:5px}a:hover{color:#ffac81}header,footer,nav,.row,.brand{display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap}
@@ -20,10 +20,10 @@ fieldset label{position:relative}fieldset input{position:absolute;opacity:0}fiel
 <header><a href="#" class="brand"><svg width="31" height="34" viewBox="0 0 40 42" fill="#ffa578" aria-hidden="true"><path d="M20 1 38 11 20 21 2 11Z M2 15 18 24V41L2 32Z M22 24 38 15V22L22 31Z M22 35 32 29V35L22 41Z"/></svg>CurseForge Studio</a>
 <nav><a href="#workflow">Workflow</a><a href="#data">Data use</a><a href="https://github.com/ExtraFlex/curseforge--studio">GitHub ↗</a></nav></header>
 <main>
-<section class="hero"><div><div class="tag">INDEPENDENT TOOL &nbsp; / &nbsp; MACOS</div>
+<section class="hero"><div><div class="tag">ADD-ON STUDIO &nbsp; / &nbsp; WEB + MAC</div>
 <h1>Build a pack.<span>Check the release.</span></h1>
 <p>Our small team uses Studio to prepare Minecraft Bedrock add-ons and Java mods. We check the package, game versions and release notes together before sending a file to CurseForge.</p>
-<a class="cta" href="#workflow">See the workflow ↓</a></div>
+<a class="cta" href="https://echotrail-studio.onrender.com/" rel="noreferrer">Open Studio ↗</a><p><small>Private team sign-in &nbsp; · &nbsp; <a href="#workflow">See the workflow ↓</a></small></p></div>
 <div class="sample" id="sample">
 <svg viewBox="0 0 480 146" role="img" aria-label="Pixel landscape of a sunset over a pine forest and lake" shape-rendering="crispEdges">
 <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4d5082"/><stop offset=".6" stop-color="#f38f74"/><stop offset="1" stop-color="#ffc17a"/></linearGradient><path id="pine" d="M-2 0h4v8h5v7H4v3h7v7H7v4h8v8h-5v4h10v8H3v10h-6V49h-17v-8h10v-4h-5v-8h8v-4h-4v-7h7v-3h-3V8h5z"/></defs>
@@ -46,13 +46,13 @@ fieldset label{position:relative}fieldset input{position:absolute;opacity:0}fiel
 <label><input type="checkbox" id="hold">Hold after moderation</label>
 <output id="result" aria-live="polite">Beta · Release after approval. This preview sends nothing.</output>
 </div></div></section>
-<section id="workflow"><div class="tag">LOCAL WORKFLOW</div><h2>From source to submission</h2>
+<section id="workflow"><div class="tag">TEAM WORKFLOW</div><h2>From source to submission</h2>
 <div class="steps">
-<article><span class="number">01 / PREPARE</span><h3>Start a project</h3><p>Create a Bedrock pack with its own manifest or bring in a Java project. Draft the public listing on the Mac before creating it in the author dashboard.</p></article>
+<article><span class="number">01 / PREPARE</span><h3>Start a project</h3><p>Create a Bedrock draft online and copy it to a connected Mac for local editing. Java projects use the Mac companion. Create the public listing in the author dashboard.</p></article>
 <article><span class="number">02 / CHECK</span><h3>Inspect the package</h3><p>Check the file structure, pack identifiers or loader metadata. Run the game separately to see how the build behaves.</p></article>
 <article><span class="number">03 / SUBMIT</span><h3>Review the release</h3><p>Confirm the file and changelog. Studio checks the file fingerprint again before upload and records the submission result locally.</p></article>
 </div></section>
-<section id="data"><div><div class="tag">INTEGRATIONS</div><h2>How we use data</h2><p>Studio is a private, noncommercial team tool. This public page uses sample data only.</p></div>
+<section id="data"><div><div class="tag">INTEGRATIONS</div><h2>How we use data</h2><p>Studio is a private, noncommercial team tool. This page uses sample data only. The sign-in link opens Add-on Studio. Team drafts and review notes stay in the private workspace.</p></div>
 <div><details open><summary>What catalog access are we requesting?</summary><p>On-demand reads of our project metadata, download counts, file lists and changelogs. The local dashboard has no scheduled catalog crawl or persistent catalog cache.</p></details>
 <details><summary>Where do publishing credentials live?</summary><p>The operator uses macOS Keychain. Uploads and metadata edits use an author token, separate from the requested catalog key. The public website has no account connection.</p></details>
 <details><summary>How does the assistant fit in?</summary><p>A local MCP server provides tools for preparing drafts, inspecting builds and reviewing releases. We plan to confirm data-handling requirements before enabling catalog lookups through the assistant.</p></details>
